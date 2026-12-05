@@ -59,3 +59,46 @@ Learned NumPy fundamentals, broadcasting, vectorization and efficient matrix ope
 Progress
 
 Day 2 - NumPy & Vectorized Thinking Completed
+
+# Day 3 – Pandas & Data Wrangling
+
+Project: Titanic Data Analysis
+
+# Objective
+
+To perform Exploratory Data Analysis (EDA) and data wrangling using Python and Pandas.
+
+# Tools Used
+
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## Tasks Completed
+
+1. Loaded the Titanic dataset.
+2. Explored dataset structure.
+3. Checked missing values.
+4. Cleaned missing data.
+5. Performed Exploratory Data Analysis (EDA).
+6. Created data visualizations.
+7. Solved 10 GroupBy and Merge questions.
+8. Analyzed passenger survival patterns.
+9. Saved the cleaned dataset.
+
+# Concepts Learned
+
+- DataFrame
+- Data Cleaning
+- Missing Values
+- GroupBy()
+- Merge()
+- Data Visualization
+- Correlation
+
+Conclusion
+
+Successfully completed Day 3 Pandas & Data Wrangling task using the Titanic dataset. 
