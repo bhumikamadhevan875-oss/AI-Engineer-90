@@ -102,3 +102,80 @@ To perform Exploratory Data Analysis (EDA) and data wrangling using Python and P
 Conclusion
 
 Successfully completed Day 3 Pandas & Data Wrangling task using the Titanic dataset. 
+
+# Day 4 – Linear Algebra for Machine Learning
+
+# Project: PCA Using SVD with NumPy
+
+Objective
+
+Implement Principal Component Analysis (PCA) using Singular Value Decomposition (SVD) and reduce a dataset from 4 dimensions to 2 dimensions.
+
+# Tasks Completed
+
+1. Dataset Loading
+
+- Loaded the Iris dataset using Scikit-learn.
+- Dataset contains 150 samples and 4 features.
+
+2. Data Standardization
+
+- Calculated mean and standard deviation.
+- Standardized the dataset using NumPy.
+
+3. Singular Value Decomposition (SVD)
+
+- Applied SVD using "np.linalg.svd()".
+- Extracted U, S and VT matrices.
+
+4. Principal Component Selection
+
+- Selected the first two principal components.
+- Created a projection matrix.
+
+5. Dimensionality Reduction
+
+- Projected the original 4D dataset into 2D.
+- Visualized the reduced dataset using Matplotlib.
+
+6. Explained Variance
+
+- PC1: 72.96%
+- PC2: 22.85%
+- Total variance retained: 95.81%
+
+# Additional Concepts
+
+Dot Product and Similarity
+
+- Understood how the dot product measures alignment between vectors.
+- Explored cosine similarity.
+
+Weight Matrix in Neural Networks
+
+- Understood how a weight matrix transforms an input vector.
+- Explored stretching, shrinking, rotation and coordinate transformation.
+
+# Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Google Colab
+
+# Key Learnings
+
+- Understanding vectors and matrices.
+- Understanding SVD and PCA.
+- Dimensionality reduction.
+- Explained variance.
+- Vector similarity using dot products.
+- Matrix transformations in neural networks.
+
+# Final Result
+
+Successfully implemented PCA using SVD in NumPy and reduced the Iris dataset from 4 dimensions to 2 dimensions while retaining approximately 95.81% of the total variance.
+
+# Day 4 Status: Completed
