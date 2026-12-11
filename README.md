@@ -178,4 +178,22 @@ Weight Matrix in Neural Networks
 
 Successfully implemented PCA using SVD in NumPy and reduced the Iris dataset from 4 dimensions to 2 dimensions while retaining approximately 95.81% of the total variance.
 
-# Day 4 Status: Completed
+# Day 5 – Calculus & Gradient Descent
+
+# Topics:
+
+- Derivatives & Partial Derivatives
+- Chain Rule
+- Gradients & Gradient Descent
+- Learning Rate
+- Sigmoid Derivative
+
+# Build / Solve:
+
+- Implement Gradient Descent using Python.
+- Fit y = mx + b.
+- Plot the Loss Curve.
+- Test Learning Rates: 0.001, 0.1, 1.0.
+- Understand Sigmoid & Softmax + Cross Entropy.
+
+# Goal: Understand how AI learns by reducing errors.
