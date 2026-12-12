@@ -226,4 +226,26 @@ Tools Used
 - Python
 - NumPy
 - Matplotlib
+  
+# Day 7 – Clean Data Pipeline
 
+This project downloads a dataset, checks missing values, cleans the data, creates charts, and generates a summary report using Python.
+
+Libraries Used:
+
+- Pandas
+- Matplotlib
+
+Steps:
+
+1. Download Titanic dataset.
+2. Display dataset information.
+3. Identify missing values.
+4. Clean the dataset.
+5. Create charts.
+6. Generate summary report.
+
+Output:
+Successfully cleaned the dataset and generated a passenger count chart and summary report.
+
+# Status: Project Completed Successfully.
