@@ -197,3 +197,33 @@ Successfully implemented PCA using SVD in NumPy and reduced the Iris dataset fro
 - Understand Sigmoid & Softmax + Cross Entropy.
 
 # Goal: Understand how AI learns by reducing errors.
+
+# Day 6: Probability & Statistics
+
+Topics Covered
+
+- Probability and distributions
+- Expectation and variance
+- Conditional probability
+- Bayes' theorem
+- Maximum Likelihood Estimation (MLE)
+- Cross-Entropy Loss
+- KL Divergence
+- A/B Testing basics
+
+# Build / Solve
+
+- Simulated Central Limit Theorem using NumPy.
+- Derived Cross-Entropy Loss from Maximum Likelihood.
+- Solved 10 Probability Interview Questions.
+
+# Learning Outcome
+
+Learned basic probability and statistics concepts used in Machine Learning and AI.
+
+Tools Used
+
+- Python
+- NumPy
+- Matplotlib
+
