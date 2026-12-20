@@ -289,3 +289,37 @@ Learning Goal
 
 Understanding how APIs work and how asynchronous programming handles multiple requests.
 
+# PostgreSQL & Vector Search – Day 9
+
+Learning SQL and database concepts for AI applications.
+
+Topics
+
+- PostgreSQL
+- SQL Queries
+- Window Functions
+- JSON Data
+- Vector Search
+- pgvector
+
+Tools
+
+- Python
+- PostgreSQL
+- Docker
+- NumPy
+- pgvector
+
+Tasks
+
+- Practice SQL queries
+- Store and retrieve JSON data
+- Search 1,000 vectors
+- Find nearest vectors
+
+Goal
+
+Learn database management and vector search for AI engineering.
+
+Day 09 – AI Engineering Journey
+
