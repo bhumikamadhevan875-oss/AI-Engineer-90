@@ -249,3 +249,43 @@ Output:
 Successfully cleaned the dataset and generated a passenger count chart and summary report.
 
 # Status: Project Completed Successfully.
+
+# FastAPI & Async – Day 8
+
+A simple Python project exploring API development and asynchronous programming.
+
+Concepts
+
+- FastAPI
+- REST APIs
+- Pydantic Validation
+- Async & Await
+- Streaming Responses
+- Concurrent Requests
+
+# Technologies
+
+- Python
+- FastAPI
+- Pydantic
+- Uvicorn
+- HTTPX
+
+# Features
+
+- Health Check API
+- Prediction API
+- Streaming API
+- 100 Concurrent Requests
+
+Run Project
+
+pip install fastapi uvicorn pydantic httpx
+uvicorn main:app --reload
+
+Open: "http://127.0.0.1:8000/docs"
+
+Learning Goal
+
+Understanding how APIs work and how asynchronous programming handles multiple requests.
+
