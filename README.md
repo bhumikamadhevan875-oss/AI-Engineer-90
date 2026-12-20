@@ -323,3 +323,40 @@ Learn database management and vector search for AI engineering.
 
 Day 09 – AI Engineering Journey
 
+# Day 10 - Docker + Week 1-2 Review
+
+## About
+This project focuses on learning Docker and deploying a FastAPI application with PostgreSQL using Docker Compose.
+
+## Topics Covered
+- Docker Images
+- Docker Containers
+- Dockerfile
+- Docker Compose
+- Docker Volumes
+- Docker Networks
+- Git Branching
+- Pull Requests
+
+## Technologies Used
+- Python
+- FastAPI
+- PostgreSQL
+- Docker
+- Git & GitHub
+
+## Project Goal
+To run a FastAPI application and PostgreSQL database using Docker Compose.
+
+## What I Learned
+- How Docker works
+- How to create containers
+- How to connect services
+- How to store database data using volumes
+
+## Author
+AI & DS Student
+
+## Day 10 Complete!
+Learning | Building | Improving
+
