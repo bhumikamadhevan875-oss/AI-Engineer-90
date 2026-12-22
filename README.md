@@ -360,3 +360,28 @@ AI & DS Student
 ## Day 10 Complete!
 Learning | Building | Improving
 
+# Day 11 – Machine Learning Essentials
+
+Today, I learned the fundamentals of Machine Learning.
+
+# Topics Covered
+
+- Introduction to Machine Learning
+- Linear Regression
+- Binary Cross-Entropy and Categorical Cross-Entropy
+- Scikit-learn
+- Model Training and Prediction
+- RMSE
+
+# Practical Tasks
+
+1. Linear Regression from Scratch
+2. Linear Regression using Scikit-learn
+3. House Price Prediction
+
+# Tools Used
+
+Python, NumPy, Scikit-learn, Google Colab.
+
+Day 11 Completed! 🚀
+
